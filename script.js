@@ -213,12 +213,14 @@ HOME_TRANSLATIONS.tr.nav.contact = 'Bize Ulaşın';
 HOME_TRANSLATIONS.en.nav.contact = 'Get in Touch';
 
 Object.assign(HOME_TRANSLATIONS.tr.gallery, {
+    kicker: 'DIA GLOBAL DI\u015e T\u0130CARET',
     title: 'Operasyon s\u00fcre\u00e7lerini u\u00e7tan uca planl\u0131yor ve y\u00f6netiyoruz.',
     slide1: 'Operasyon s\u00fcre\u00e7lerini u\u00e7tan uca planl\u0131yor ve y\u00f6netiyoruz.',
     slide2: 'Her a\u015famada h\u0131zl\u0131 ve g\u00fcvenilir \u00e7\u00f6z\u00fcmler sunuyoruz.'
 });
 
 Object.assign(HOME_TRANSLATIONS.en.gallery, {
+    kicker: 'DIA GLOBAL FOREIGN TRADE',
     title: 'We plan and manage operational processes end to end.',
     slide1: 'We plan and manage operational processes end to end.',
     slide2: 'We provide fast and reliable solutions at every stage.'
@@ -241,6 +243,24 @@ Object.assign(HOME_TRANSLATIONS.en, {
         firstText: 'We build trade structures that create sustainable value across different markets.',
         secondTitle: 'We develop solutions aligned with our business partners\' growth goals.',
         secondText: 'We make trade more efficient with the right source, the right market, and the right strategy.'
+    }
+});
+
+Object.assign(HOME_TRANSLATIONS.tr, {
+    homeAccordion: {
+        export: '&#304;hracat',
+        logistics: 'Lojistik',
+        sourcing: 'Tedarik',
+        tagline: 'D&#305;&#351; Ticarette G&uuml;ven'
+    }
+});
+
+Object.assign(HOME_TRANSLATIONS.en, {
+    homeAccordion: {
+        export: 'Export',
+        logistics: 'Logistics',
+        sourcing: 'Sourcing',
+        tagline: 'Confidence in Global Trade'
     }
 });
 
@@ -342,20 +362,8 @@ const INNER_PAGE_TRANSLATIONS = {
             { selector: 'footer .footer-bottom p', html: '&copy; 2026 Dia D&#305;&#351; Ticaret &ndash; Dia Global. T&uuml;m haklar&#305; sakl&#305;d&#305;r.' }
         ],
         pages: {
-            about: [
-                { selector: '.page-title', html: 'Hakk&#305;m&#305;zda' },
-                { selector: '#dia-dis-ticaret', html: '<div class="about-panel-text"><h3>Dia D&#305;&#351; Ticaret</h3><p>2021 y&#305;l&#305;nda &#304;stanbul&rsquo;da kurulmu&#351; olup uluslararas&#305; d&#305;&#351; ticaret alan&#305;nda faaliyet g&ouml;stermektedir. Dia Global markas&#305; alt&#305;nda, m&uuml;&#351;terilerimize g&uuml;venilir ve s&uuml;rd&uuml;r&uuml;lebilir ticaret &ccedil;&ouml;z&uuml;mleri sunmaktay&#305;z.</p><p>Farkl&#305; pazarlarda edindi&#287;imiz deneyim sayesinde, ihracat ve ithalat s&uuml;re&ccedil;lerini etkin bir &#351;ekilde y&ouml;neterek i&#351; ortaklar&#305;m&#305;za de&#287;er kat&#305;yoruz. Operasyonel g&uuml;c&uuml;m&uuml;z ve &ccedil;&ouml;z&uuml;m odakl&#305; yakla&#351;&#305;m&#305;m&#305;z ile global ticaretin dinamiklerine uyum sa&#287;layarak hizmet vermeye devam ediyoruz.</p><p>M&uuml;&#351;teri odakl&#305; &ccedil;al&#305;&#351;ma anlay&#305;&#351;&#305;m&#305;zla, kaliteyi s&uuml;rekli geli&#351;tirmeyi, i&#351; ahlak&#305; ve d&uuml;r&uuml;stl&uuml;&#287;&uuml; temel ilke olarak benimsemeyi &ouml;nceli&#287;imiz olarak g&ouml;r&uuml;yoruz. &#304;nsan kayna&#287;&#305;na verdi&#287;imiz de&#287;er ve s&uuml;rd&uuml;r&uuml;lebilir b&uuml;y&uuml;me yakla&#351;&#305;m&#305;m&#305;z ile uluslararas&#305; alanda g&uuml;&ccedil;l&uuml; bir i&#351; orta&#287;&#305; olmay&#305; hedefliyoruz.</p></div><figure class="content-image dia-trade-image"><img src="img/optimized/about-trade.webp" alt="Dia D&#305;&#351; Ticaret g&ouml;rseli" loading="lazy" decoding="async"></figure>' },
-                { selector: '#vizyon-yaklasimimiz', html: '<figure class="content-image"><img src="img/optimized/about-vision.webp" alt="Vizyon ve yakla&#351;&#305;m" loading="lazy" decoding="async"></figure><div class="about-panel-text"><h3>Vizyon &amp; Yakla&#351;&#305;m&#305;m&#305;z</h3><p>Uluslararas&#305; ticarette g&uuml;venilir ve s&uuml;rd&uuml;r&uuml;lebilir &ccedil;&ouml;z&uuml;mler sunarak, i&#351; ortaklar&#305;m&#305;z i&ccedil;in uzun vadeli de&#287;er yaratmay&#305; hedefliyoruz. De&#287;i&#351;en global ticaret dinamiklerine h&#305;zl&#305; uyum sa&#287;layarak, &ccedil;&ouml;z&uuml;m odakl&#305; ve &#351;effaf bir hizmet anlay&#305;&#351;&#305; benimsiyoruz.</p></div>' }
-            ],
-            services: [
-                { selector: '.page-kicker', html: 'Operasyon Alanlar&#305;' },
-                { selector: '.page-title', html: 'Hizmetlerimiz' },
-                { selector: '.page-description', html: 'S&#305;n&#305;r &ouml;tesi ticaretin t&uuml;m s&uuml;re&ccedil;lerini, ba&#351;lang&#305;&ccedil;tan nihai teslimata kadar tek elden ve entegre &#351;ekilde y&ouml;netiyoruz.' },
-                { selector: '#ihracat-cozumleri .service-card-heading > div', html: '<h3>&#304;hracat &Ccedil;&ouml;z&uuml;mleri</h3><p class="service-subheading">U&ccedil;tan uca ihracat operasyonu</p>' },
-                { selector: '#ithalat-cozumleri .service-card-heading > div', html: '<h3>&#304;thalat &Ccedil;&ouml;z&uuml;mleri</h3><p class="service-subheading">Planl&#305; ithalat ak&#305;&#351;&#305;</p>' },
-                { selector: '#gumrukleme-ve-lojistik .service-card-heading > div', html: '<h3>G&uuml;mr&uuml;kleme &amp; Lojistik</h3><p class="service-subheading">Belge ve sevkiyat koordinasyonu</p>' },
-                { selector: '#urun-ve-tedarik-yonetimi .service-card-heading > div', html: '<h3>&Uuml;r&uuml;n &amp; Tedarik Y&ouml;netimi</h3><p class="service-subheading">Kaynak bulma ve tedarik kurgusu</p>' }
-            ],
+            about: [],
+            services: [],
             contact: [
                 { selector: '.page-hero .page-kicker', html: 'Bize Ula&#351;&#305;n' },
                 { selector: '.page-hero .page-title', html: '&#304;leti&#351;im' },
@@ -460,20 +468,8 @@ const INNER_PAGE_TRANSLATIONS = {
             { selector: 'footer .footer-bottom p', html: '&copy; 2026 Dia Foreign Trade &ndash; Dia Global. All rights reserved.' }
         ],
         pages: {
-            about: [
-                { selector: '.page-title', html: 'About Us' },
-                { selector: '#dia-dis-ticaret', html: '<div class="about-panel-text"><h3>Dia Foreign Trade</h3><p>Established in Istanbul in 2021, Dia Foreign Trade operates in the field of international trade. Under the Dia Global brand, we provide reliable and sustainable trade solutions to our clients.</p><p>With experience across different markets, we effectively manage export and import processes and create value for our business partners. With our operational strength and solution-oriented approach, we continue to serve by adapting to the dynamics of global trade.</p><p>With our customer-focused working approach, we see continuous quality improvement, business ethics, and honesty as our core priorities. With the value we place on human resources and our sustainable growth approach, we aim to be a strong business partner internationally.</p></div><figure class="content-image dia-trade-image"><img src="img/optimized/about-trade.webp" alt="Dia Foreign Trade visual" loading="lazy" decoding="async"></figure>' },
-                { selector: '#vizyon-yaklasimimiz', html: '<figure class="content-image"><img src="img/optimized/about-vision.webp" alt="Vision and approach" loading="lazy" decoding="async"></figure><div class="about-panel-text"><h3>Vision &amp; Approach</h3><p>We aim to create long-term value for our partners by providing reliable and sustainable solutions in international trade. By adapting quickly to changing global trade dynamics, we adopt a solution-oriented and transparent service approach.</p></div>' }
-            ],
-            services: [
-                { selector: '.page-kicker', html: 'Operational Areas' },
-                { selector: '.page-title', html: 'Our Services' },
-                { selector: '.page-description', html: 'We manage every stage of cross-border trade from the first step to final delivery through one integrated structure.' },
-                { selector: '#ihracat-cozumleri .service-card-heading > div', html: '<h3>Export Solutions</h3><p class="service-subheading">End-to-end export operations</p>' },
-                { selector: '#ithalat-cozumleri .service-card-heading > div', html: '<h3>Import Solutions</h3><p class="service-subheading">Structured import workflow</p>' },
-                { selector: '#gumrukleme-ve-lojistik .service-card-heading > div', html: '<h3>Customs and Logistics</h3><p class="service-subheading">Documentation and shipment coordination</p>' },
-                { selector: '#urun-ve-tedarik-yonetimi .service-card-heading > div', html: '<h3>Product &amp; Supply Management</h3><p class="service-subheading">Sourcing and supply structure</p>' }
-            ],
+            about: [],
+            services: [],
             contact: [
                 { selector: '.page-hero .page-kicker', html: 'Get in Touch' },
                 { selector: '.page-hero .page-title', html: 'Contact' },
@@ -791,6 +787,9 @@ document.addEventListener('DOMContentLoaded', function () {
     initializeLanguageDropdown();
     initializeHomeLanguageSwitcher();
     initializeCookieConsentBanner();
+    initializeHomeAccordion();
+    initializeHomeScrollReveal();
+    initializeHomeFeatureSliders();
     initializeHomeGallery();
     initializeContactMap();
 
@@ -1113,6 +1112,150 @@ function showContactModal() {
             modal.remove();
         }
     });
+}
+
+function initializeHomeAccordion() {
+    const accordion = document.querySelector('[data-home-accordion]');
+    if (!accordion) {
+        return;
+    }
+
+    const panels = Array.from(accordion.querySelectorAll('[data-accordion-panel]'));
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let currentIndex = Math.max(0, panels.findIndex(panel => panel.classList.contains('is-active')));
+    let timerId = 0;
+
+    const activate = index => {
+        currentIndex = (index + panels.length) % panels.length;
+        panels.forEach((panel, panelIndex) => {
+            const isActive = panelIndex === currentIndex;
+            panel.classList.toggle('is-active', isActive);
+            panel.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+        });
+    };
+
+    const stop = () => {
+        window.clearInterval(timerId);
+        timerId = 0;
+    };
+
+    const start = () => {
+        stop();
+        if (reduceMotion || document.hidden) {
+            return;
+        }
+        timerId = window.setInterval(() => activate(currentIndex + 1), 3600);
+    };
+
+    panels.forEach((panel, index) => {
+        panel.setAttribute('role', 'button');
+        panel.setAttribute('aria-expanded', index === currentIndex ? 'true' : 'false');
+        panel.addEventListener('pointerenter', () => {
+            stop();
+            activate(index);
+        });
+        panel.addEventListener('focus', () => {
+            stop();
+            activate(index);
+        });
+        panel.addEventListener('click', () => activate(index));
+        panel.addEventListener('keydown', event => {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                activate(index);
+            }
+        });
+    });
+
+    accordion.addEventListener('pointerleave', start);
+    accordion.addEventListener('focusout', event => {
+        if (!accordion.contains(event.relatedTarget)) {
+            start();
+        }
+    });
+    document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
+
+    activate(currentIndex);
+    start();
+}
+
+function initializeHomeFeatureSliders() {
+    const sliders = Array.from(document.querySelectorAll('[data-feature-slider]'));
+    if (!sliders.length) {
+        return;
+    }
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    sliders.forEach(slider => {
+        const slides = Array.from(slider.querySelectorAll('.home-feature-slide'));
+        if (slides.length < 2) {
+            return;
+        }
+
+        let currentIndex = Math.max(0, slides.findIndex(slide => slide.classList.contains('is-active')));
+        let intervalId = 0;
+        let delayId = 0;
+        const initialDelay = Number(slider.dataset.sliderDelay || 0);
+
+        const show = index => {
+            currentIndex = (index + slides.length) % slides.length;
+            slides.forEach((slide, slideIndex) => {
+                slide.classList.toggle('is-active', slideIndex === currentIndex);
+            });
+        };
+
+        const stop = () => {
+            window.clearTimeout(delayId);
+            window.clearInterval(intervalId);
+            delayId = 0;
+            intervalId = 0;
+        };
+
+        const start = () => {
+            stop();
+            if (reduceMotion || document.hidden) {
+                return;
+            }
+
+            delayId = window.setTimeout(() => {
+                show(currentIndex + 1);
+                intervalId = window.setInterval(() => show(currentIndex + 1), 4800);
+            }, initialDelay || 4800);
+        };
+
+        slider.addEventListener('pointerenter', stop);
+        slider.addEventListener('pointerleave', start);
+        slider.addEventListener('focusin', stop);
+        slider.addEventListener('focusout', start);
+        document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
+
+        show(currentIndex);
+        start();
+    });
+}
+
+function initializeHomeScrollReveal() {
+    const section = document.querySelector('.home-gallery-shell');
+    if (!section) {
+        return;
+    }
+
+    if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        section.classList.add('is-revealed');
+        return;
+    }
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-revealed');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.22 });
+
+    observer.observe(section);
 }
 
 function initializeHomeGallery() {
@@ -1644,3 +1787,178 @@ if ('IntersectionObserver' in window) {
 }
 
 console.log('Dia Global Website - Scripts Loaded Successfully');
+
+// Footer translations shared with the homepage for inner pages.
+HOME_TRANSLATIONS.tr.modern = {
+    footerCompany: 'Dia Global',
+    footerSolutions: 'Çözümlerimiz',
+    footerContact: 'İletişim',
+    footerAddress: 'Çayiçi Mah. Yılmaz Cad. No: 33B D: 7<br>Sapanca, Sakarya · Türkiye',
+    footerCopyright: '© 2026 Dia Global. Tüm hakları saklıdır.',
+    footerKvkk: 'KVKK Aydınlatma Metni',
+    export: 'İhracat çözümleri',
+    import: 'İthalat çözümleri',
+    logistics: 'Gümrükleme & lojistik',
+    sourcing: 'Ürün & tedarik yönetimi'
+};
+HOME_TRANSLATIONS.en.modern = {
+    footerCompany: 'Dia Global',
+    footerSolutions: 'Our solutions',
+    footerContact: 'Contact',
+    footerAddress: 'Çayiçi Mah. Yılmaz Cad. No: 33B D: 7<br>Sapanca, Sakarya · Türkiye',
+    footerCopyright: '© 2026 Dia Global. All rights reserved.',
+    footerKvkk: 'Personal Data Notice',
+    export: 'Export solutions',
+    import: 'Import solutions',
+    logistics: 'Customs & logistics',
+    sourcing: 'Products & sourcing'
+};
+
+
+
+// Corporate copy shared by static pages and the language switcher.
+HOME_TRANSLATIONS.tr.corporate = {
+    "text0":  "Hakkımızda",
+    "text1":  "Biz Kimiz?",
+    "text2":  "Dia Global, 2021 yılında İstanbul’da kurulan; uluslararası ticaret, ürün tedariki ve dış ticaret operasyonları alanlarında faaliyet gösteren bir dış ticaret şirketidir.",
+    "text3":  "Farklı sektörlerde geliştirdiğimiz üretici ve tedarikçi ağımızı uluslararası pazarlarla buluşturuyor; doğrudan ticaretten ürün tedarikine, ithalat ve ihracat operasyonlarından sevkiyat ve teslimata kadar süreci bütünsel bir yaklaşımla yönetiyoruz.",
+    "text4":  "Bizim için dış ticaret, yalnızca bir ürünü bir noktadan diğerine ulaştırmak değildir. Her işi kendi işimiz gibi sahipleniyor; sürecin her aşamasında detaylara aynı hassasiyetle yaklaşıyoruz. Doğru ürünün, doğru koşullarda, doğru zamanda ve doğru şekilde ulaşması için süreci başından sonuna kadar yakından takip ediyoruz.",
+    "text5":  "Detayların sonucu belirlediğine inanıyoruz. Bu nedenle işimizin her aşamasında <strong>doğruluğu, hızı, şeffaflığı ve özeni</strong> ön planda tutuyor; iş ortaklarımızla güvene dayalı, sürdürülebilir ticari ilişkiler kurmayı önemsiyoruz.",
+    "text6":  "Çünkü Dia Global’de hedefimiz yalnızca işi tamamlamak değil, her işte mükemmelliği yakalamaktır.",
+    "text7":  "Ticarete Bakışımız",
+    "text8":  "Ticareti yalnızca ürünlerin değil; güvenin, emeğin ve uzun vadeli ilişkilerin sınırları aşması olarak görüyoruz.",
+    "text9":  "Her işte yüksek standartları koruyor, detaylara önem veriyor ve sürekli daha iyisini arıyoruz.",
+    "text10":  "Mükemmellik",
+    "text11":  "Her işte yüksek standartları hedefliyor, en küçük detayın dahi sonucun kalitesini etkilediğine inanıyoruz.",
+    "text12":  "Güven",
+    "text13":  "Şeffaflık, doğruluk ve verdiğimiz sözlerin arkasında durmak, kurduğumuz tüm ticari ilişkilerin temelini oluşturur.",
+    "text14":  "Sahiplenme",
+    "text15":  "Üstlendiğimiz her işi kendi işimiz gibi görüyor; tedarikten operasyona, sevkiyattan teslimata kadar sürecin her aşamasını yakından takip ediyoruz.",
+    "text16":  "Sürekli Gelişim",
+    "text17":  "Yeni ürünleri, pazarları ve ticaret fırsatlarını araştırıyor; değişen dünya ticaretine uyum sağlayarak her zaman daha iyisini yapmanın yollarını arıyoruz.",
+    "text18":  "Hedefimiz",
+    "text19":  "Dia Global olarak hedefimiz; farklı sektörlerde geliştirdiğimiz ticaret ve tedarik ağını yeni ürünler, yeni pazarlar ve güçlü iş birlikleriyle sürekli genişletmektir.",
+    "text20":  "Uluslararası ticarette değişen ihtiyaçları ve yeni fırsatları yakından takip ederek, farklı pazarlarda sürdürülebilir ve uzun vadeli ticari ilişkiler geliştirmeyi amaçlıyoruz.",
+    "text21":  "Her yeni iş birliğini yalnızca bugünün ticareti olarak değil, gelecekte birlikte büyüyebileceğimiz yeni bir başlangıç olarak görüyoruz.",
+    "text22":  "Faaliyet Alanlarımız",
+    "text23":  "Üretimden uluslararası pazarlara, ticaretin her aşamasında.",
+    "text24":  "Dia Global olarak farklı sektörlerdeki ticaret ve tedarik faaliyetlerimizi, uluslararası ticaret alanındaki deneyimimizle bir araya getiriyoruz.",
+    "text25":  "Ürün tedarikinden doğrudan ticarete, ithalat ve ihracat operasyonlarından lojistik koordinasyonuna kadar geniş bir alanda faaliyet gösteriyoruz.",
+    "text26":  "GENEL TİCARET",
+    "text27":  "Farklı sektörlerde geliştirdiğimiz üretici ve tedarikçi ağımızla, ürünleri uluslararası pazarlarla buluşturuyoruz. <strong>Tekstil, ev \u0026 yaşam, gıda ve ambalaj öne çıkan faaliyet alanlarımız arasında yer alırken, farklı sektör ve ürün gruplarındaki ticaret ve tedarik fırsatlarını da değerlendiriyoruz.</strong>",
+    "text28":  "Tekstil",
+    "text29":  "Geniş ürün ve üretici ağımızla tekstilin farklı alanlarında uluslararası ticaret ve tedarik faaliyetleri yürütüyoruz.",
+    "text30":  "Ev \u0026 Yaşam",
+    "text31":  "Ev ve yaşam ürünlerinde farklı üretici ve ürün gruplarını uluslararası pazarlarla buluşturuyoruz.",
+    "text32":  "Gıda",
+    "text33":  "Seçili gıda ürünlerinde güvenilir üreticilerle uluslararası ticaret ve tedarik faaliyetleri yürütüyoruz.",
+    "text34":  "Ambalaj",
+    "text35":  "Farklı ihtiyaçlara yönelik ambalaj ürünlerinde uluslararası ticaret ve tedarik faaliyetleri yürütüyoruz.",
+    "text36":  "DIŞ TİCARET ÇÖZÜMLERİ",
+    "text37":  "Uluslararası ticaretin farklı aşamalarında edindiğimiz deneyimle; ithalat ve ihracat operasyonlarından ürün ve tedarik yönetimine, ticari aracılıktan lojistik ve gümrük süreçlerinin koordinasyonuna kadar kapsamlı çözümler sunuyoruz.",
+    "text38":  "Her operasyonu kendi gereklilikleri doğrultusunda değerlendiriyor, sürecin doğru, kontrollü ve verimli şekilde ilerlemesi için tüm aşamaları yakından takip ediyoruz.",
+    "text39":  "İthalat \u0026 İhracat Operasyonları",
+    "text40":  "Uluslararası ticaret alanındaki deneyimimizle, ithalat ve ihracat operasyonlarını başından sonuna kadar planlıyor ve koordine ediyoruz.",
+    "text41":  "Ürünün ve ticari koşulların değerlendirilmesinden gerekli dış ticaret belgelerinin hazırlanmasına, sevkiyat organizasyonundan gümrük ve teslimat süreçlerinin koordinasyonuna kadar operasyonun tüm aşamalarını yakından takip ediyoruz.",
+    "text42":  "Her ticaretin kendi dinamikleri olduğunun bilinciyle; ülke, ürün, teslim şekli ve operasyonel gerekliliklere göre süreci şekillendiriyor, olası riskleri önceden değerlendirerek doğru ve verimli çözümler geliştiriyoruz.",
+    "text43":  "Amacımız, ithalat ve ihracat süreçlerini iş ortaklarımız için daha güvenilir, kontrollü ve etkin bir yapıya dönüştürmektir.",
+    "text44":  "Ürün \u0026 Tedarik Yönetimi",
+    "text45":  "İş ortaklarımızın ihtiyaçlarına uygun ürünlerin ve doğru üreticilerin belirlenmesinden başlayarak tedarik sürecinin tüm aşamalarını planlıyor ve koordine ediyoruz.",
+    "text46":  "Geliştirdiğimiz üretici ve tedarikçi ağı sayesinde farklı sektör ve ürün gruplarında araştırma gerçekleştiriyor; alternatif üreticileri, ürün özelliklerini, fiyatları ve ticari koşulları değerlendiriyoruz.",
+    "text47":  "Tekliflerin alınması ve karşılaştırılması, numune ve üretim süreçlerinin takibi, kalite gerekliliklerinin koordinasyonu ve teslimat planlaması gibi aşamaları ihtiyaca göre yönetiyoruz.",
+    "text48":  "Amacımız yalnızca ürün bulmak değil; <strong>doğru ürünü, doğru üretici ve doğru ticari koşullarla buluşturarak güvenilir ve sürdürülebilir bir tedarik yapısı oluşturmaktır.</strong>",
+    "text49":  "Ticari Aracılık \u0026 İş Geliştirme",
+    "text50":  "Üreticiler, tedarikçiler ve alıcılar arasında doğru ticari bağlantıların kurulmasına aracılık ediyor; tarafların ihtiyaçlarına uygun iş birliği fırsatlarının geliştirilmesine katkı sağlıyoruz.",
+    "text51":  "Mevcut ticari ağımızın yanı sıra yeni ürünleri, üreticileri ve pazarları araştırıyor; potansiyel iş ortaklarının belirlenmesinden ilk temasların kurulmasına ve ticari görüşmelerin ilerletilmesine kadar süreci destekliyoruz.",
+    "text52":  "Her iş birliğini yalnızca kısa vadeli bir ticari işlem olarak değil, karşılıklı değer yaratabilecek uzun vadeli bir ilişki olarak değerlendiriyoruz.",
+    "text53":  "Hedefimiz, doğru tarafları doğru fırsatlarla buluşturarak sürdürülebilir ve güçlü ticari ilişkilerin kurulmasına katkı sağlamaktır.",
+    "text54":  "Lojistik \u0026 Gümrük Koordinasyonu",
+    "text55":  "Uluslararası ticaretin önemli bir parçası olan lojistik ve gümrük süreçlerini, ilgili hizmet sağlayıcılar ve iş ortaklarımızla koordinasyon içerisinde yönetiyoruz.",
+    "text56":  "Uygun taşıma yönteminin ve rotanın belirlenmesinden sevkiyat planlamasına, gerekli belgelerin hazırlanmasından gümrük süreçlerinin koordinasyonuna kadar operasyonun ilerleyişini yakından takip ediyoruz.",
+    "text57":  "Karayolu, denizyolu ve havayolu gibi farklı taşıma seçeneklerini operasyonun gerekliliklerine göre değerlendiriyor; zamanlama, maliyet ve teslimat koşullarını birlikte ele alıyoruz.",
+    "text58":  "Amacımız, ürünlerin çıkış noktasından varış noktasına kadar olan süreci, doğru planlama ve etkin koordinasyonla güvenilir ve verimli şekilde tamamlamaktır."
+};
+HOME_TRANSLATIONS.en.corporate = {
+    "text0":  "About Us",
+    "text1":  "Who We Are",
+    "text2":  "Dia Global is an international trade company founded in Istanbul in 2021, operating in international commerce, product sourcing and foreign trade operations.",
+    "text3":  "We connect the manufacturers and suppliers in our network across different sectors with international markets, managing the entire process from direct trade and product sourcing to import and export operations, shipping and delivery.",
+    "text4":  "For us, international trade means more than moving a product from one place to another. We take ownership of every project as if it were our own, giving each detail the same care throughout the process. We closely follow every step to ensure the right product arrives under the right conditions, at the right time and in the right way.",
+    "text5":  "We believe details determine the outcome. That is why <strong>accuracy, speed, transparency and care</strong> guide every stage of our work, as we build sustainable commercial relationships founded on trust.",
+    "text6":  "At Dia Global, our goal is not simply to complete a project, but to achieve excellence in everything we do.",
+    "text7":  "Our Perspective on Trade",
+    "text8":  "We see trade as the movement of trust, effort and long-term relationships across borders, alongside products.",
+    "text9":  "We maintain high standards in every project, pay attention to details and continually seek to improve.",
+    "text10":  "Excellence",
+    "text11":  "We aim for high standards in every project, believing that even the smallest detail affects the quality of the outcome.",
+    "text12":  "Trust",
+    "text13":  "Transparency, accuracy and keeping our promises form the foundation of all our commercial relationships.",
+    "text14":  "Ownership",
+    "text15":  "We treat every project as our own, closely following each stage from sourcing and operations to shipping and delivery.",
+    "text16":  "Continuous Improvement",
+    "text17":  "We research new products, markets and trade opportunities, adapting to changes in global trade and always looking for ways to do better.",
+    "text18":  "Our Goal",
+    "text19":  "Our goal at Dia Global is to continually expand our trade and sourcing network across sectors through new products, new markets and strong partnerships.",
+    "text20":  "By closely following changing needs and emerging opportunities in international trade, we aim to develop sustainable, long-term commercial relationships in different markets.",
+    "text21":  "We see every new partnership as the beginning of an opportunity to grow together in the future, beyond the business we do today.",
+    "text22":  "What We Do",
+    "text23":  "From production to international markets, at every stage of trade.",
+    "text24":  "At Dia Global, we combine our trade and sourcing activities across sectors with our experience in international commerce.",
+    "text25":  "Our activities span product sourcing, direct trade, import and export operations, and logistics coordination.",
+    "text26":  "GENERAL TRADE",
+    "text27":  "Through our network of manufacturers and suppliers across sectors, we connect products with international markets. <strong>Textiles, home and living, food and packaging are among our main areas of activity, while we also explore trade and sourcing opportunities in other sectors and product groups.</strong>",
+    "text28":  "Textiles",
+    "text29":  "With our extensive product and manufacturer network, we conduct international trade and sourcing activities across different areas of textiles.",
+    "text30":  "Home \u0026 Living",
+    "text31":  "We connect manufacturers and product groups in the home and living sector with international markets.",
+    "text32":  "Food",
+    "text33":  "We work with reliable manufacturers on international trade and sourcing activities for selected food products.",
+    "text34":  "Packaging",
+    "text35":  "We conduct international trade and sourcing activities for packaging products that address different needs.",
+    "text36":  "INTERNATIONAL TRADE SOLUTIONS",
+    "text37":  "Drawing on our experience across the stages of international trade, we offer comprehensive solutions covering import and export operations, product and sourcing management, trade intermediation, and the coordination of logistics and customs processes.",
+    "text38":  "We assess each operation according to its own requirements and closely follow every stage to keep the process accurate, controlled and efficient.",
+    "text39":  "Import \u0026 Export Operations",
+    "text40":  "With our experience in international trade, we plan and coordinate import and export operations from start to finish.",
+    "text41":  "We closely follow every stage, from assessing products and commercial terms and preparing the required trade documents to arranging shipments and coordinating customs and delivery processes.",
+    "text42":  "Recognising that each transaction has its own dynamics, we shape the process around the country, product, delivery terms and operational requirements, assessing potential risks in advance to develop effective and efficient solutions.",
+    "text43":  "Our aim is to make import and export processes more reliable, controlled and effective for our business partners.",
+    "text44":  "Product \u0026 Sourcing Management",
+    "text45":  "Starting with identifying suitable products and manufacturers for our business partners, we plan and coordinate every stage of the sourcing process.",
+    "text46":  "Through our manufacturer and supplier network, we research different sectors and product groups, evaluating alternative manufacturers, product specifications, prices and commercial terms.",
+    "text47":  "As required, we manage quotation collection and comparison, sample and production follow-up, coordination of quality requirements and delivery planning.",
+    "text48":  "Our goal goes beyond finding products: <strong>we bring together the right product, manufacturer and commercial terms to build a reliable and sustainable sourcing structure.</strong>",
+    "text49":  "Trade Intermediation \u0026 Business Development",
+    "text50":  "We help establish the right commercial connections between manufacturers, suppliers and buyers, contributing to partnership opportunities that meet each party\u0027s needs.",
+    "text51":  "Alongside our existing network, we research new products, manufacturers and markets, supporting the process from identifying potential business partners to making initial contact and advancing commercial discussions.",
+    "text52":  "We see every partnership as a long-term relationship that can create mutual value, beyond a short-term transaction.",
+    "text53":  "Our goal is to help build strong, sustainable commercial relationships by connecting the right parties with the right opportunities.",
+    "text54":  "Logistics \u0026 Customs Coordination",
+    "text55":  "We manage logistics and customs processes, an essential part of international trade, in coordination with the relevant service providers and business partners.",
+    "text56":  "We closely follow operations from choosing suitable transport methods and routes to shipment planning, document preparation and coordination of customs processes.",
+    "text57":  "We assess road, sea and air transport options according to operational requirements, considering timing, costs and delivery conditions together.",
+    "text58":  "Our aim is to complete the journey from origin to destination reliably and efficiently through careful planning and effective coordination."
+};
+HOME_TRANSLATIONS.tr.nav.services = 'Faaliyet Alanlarımız';
+HOME_TRANSLATIONS.en.nav.services = 'What We Do';
+PAGE_TITLES.tr.services = 'Dia Global - Faaliyet Alanlarımız';
+PAGE_TITLES.en.services = 'Dia Global - What We Do';
+Object.assign(HOME_TRANSLATIONS.tr.corporate, {
+    "allActivities":  "Tüm faaliyet alanları",
+    "sourcingTitle":  "Ürün \u0026 Tedarik Yönetimi",
+    "tradeTitle":  "GENEL TİCARET",
+    "logisticsTitle":  "Lojistik \u0026 Gümrük Koordinasyonu",
+    "operationsTitle":  "İthalat \u0026 İhracat Operasyonları",
+    "brokerageTitle":  "Ticari Aracılık \u0026 İş Geliştirme"
+});
+Object.assign(HOME_TRANSLATIONS.en.corporate, {
+    "allActivities":  "Explore all activities",
+    "sourcingTitle":  "Product \u0026 Sourcing Management",
+    "tradeTitle":  "GENERAL TRADE",
+    "logisticsTitle":  "Logistics \u0026 Customs Coordination",
+    "operationsTitle":  "Import \u0026 Export Operations",
+    "brokerageTitle":  "Trade Intermediation \u0026 Business Development"
+});
+
+HOME_TRANSLATIONS.tr.nav.headerContact = 'İletişim';
+HOME_TRANSLATIONS.en.nav.headerContact = 'Contact';
