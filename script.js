@@ -1,6 +1,6 @@
 const HOME_TRANSLATIONS = {
     tr: {
-        documentTitle: 'Dia Global \u2013 D\u0131\u015f Ticarette Yeni Nesil \u00c7\u00f6z\u00fcmler',
+        documentTitle: 'Dia Dış Ticaret | Dia Global',
         nav: {
             home: 'Ana Sayfa',
             about: 'Hakkımızda',
@@ -104,7 +104,7 @@ const HOME_TRANSLATIONS = {
         }
     },
     en: {
-        documentTitle: 'Dia Global \u2013 Next Generation Foreign Trade Solutions',
+        documentTitle: 'Dia Dış Ticaret | Dia Global',
         nav: {
             home: 'Home',
             about: 'About Us',
@@ -294,7 +294,7 @@ Object.assign(HOME_TRANSLATIONS.en.footer, {
 
 const PAGE_TITLES = {
     tr: {
-        home: 'Dia Global \u2013 D\u0131\u015f Ticarette Yeni Nesil \u00c7\u00f6z\u00fcmler',
+        home: 'Dia Dış Ticaret | Dia Global',
         about: 'Dia Global - Hakk\u0131m\u0131zda',
         services: 'Dia Global - Hizmetlerimiz',
         contact: 'Dia Global - \u0130leti\u015fim',
@@ -302,7 +302,7 @@ const PAGE_TITLES = {
         solutions: 'Dia Global - \u00c7\u00f6z\u00fcmler'
     },
     en: {
-        home: 'Dia Global \u2013 Next Generation Foreign Trade Solutions',
+        home: 'Dia Dış Ticaret | Dia Global',
         about: 'Dia Global - About Us',
         services: 'Dia Global - Our Services',
         contact: 'Dia Global - Contact',
