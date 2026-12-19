@@ -1,4 +1,18 @@
 /* Corporate pages retain the site's hero, header and footer. */
+/* Match the prominent hero heading used on the home page. */
+body.inner-page[data-page-id="about"] .page-hero .container,
+body.inner-page[data-page-id="services"] .page-hero .container {
+    align-items: flex-start;
+}
+body.inner-page[data-page-id="about"] .page-hero .page-title,
+body.inner-page[data-page-id="services"] .page-hero .page-title {
+    max-width: 800px;
+    color: #fff !important;
+    font: 700 clamp(36px, 3.25vw, 60px)/1.08 'Segoe UI', Arial, sans-serif !important;
+    letter-spacing: -.04em !important;
+    text-align: left !important;
+    text-shadow: 0 2px 16px rgba(0, 15, 30, .3) !important;
+}
 .dg-services-hero-intro {
     width: 100%;
     max-width: 1060px;
@@ -17,11 +31,17 @@
 .dg-services-hero-intro p {
     margin: 0 0 14px;
     color: inherit;
-    font-size: clamp(14px, 1.1vw, 16px);
+    font-size: clamp(15px, calc(1.1vw + 1px), 17px);
     line-height: 1.75;
 }
 .dg-services-hero-intro p:last-child { margin-bottom: 0; }
 .dg-corporate > #genel-ticaret { margin-top: 0; padding-top: 0; border-top: 0; }
+#main-content:has(.dg-corporate-section:target) .page-hero,
+.dg-corporate:has(> .dg-corporate-section:target) > .dg-corporate-section:not(:target) {
+    display: none;
+}
+.dg-corporate:has(> .dg-corporate-section:target) { padding-top: 120px; }
+.dg-corporate > .dg-corporate-section:target { margin-top: 0; padding-top: 0; border-top: 0; }
 .dg-corporate {
     max-width: 1160px;
     padding-top: clamp(48px, 7vw, 96px);
@@ -38,7 +58,7 @@
 }
 .dg-corporate h2 { font-size: clamp(28px, 3.2vw, 42px); }
 .dg-corporate h3 { font-size: clamp(22px, 2.3vw, 29px); }
-.dg-corporate p { font-size: 16px; line-height: 1.85; margin: 0 0 18px; }
+.dg-corporate p { font-size: 17px; line-height: 1.85; margin: 0 0 18px; }
 .dg-corporate p:last-child { margin-bottom: 0; }
 .dg-corporate section,
 .dg-corporate article,
@@ -71,9 +91,22 @@
 }
 .dg-corporate-grid article { border-top: 1px solid #dce4eb; padding-top: 24px; }
 .dg-corporate-grid h3 { margin-bottom: 14px; }
+.dg-sectors article {
+    margin-top: 36px;
+    padding-top: 36px;
+    border-top: 1px solid #dce4eb;
+}
+.dg-sectors h3 { margin-bottom: 14px; }
+.dg-sectors .dg-corporate-image {
+    aspect-ratio: 4 / 3;
+    width: 100%;
+    background: linear-gradient(135deg, #eef5f9, #dce8f0);
+}
+.dg-sectors .dg-corporate-image img { height: 100%; }
 .dg-corporate-solutions { margin-top: 48px; }
-.dg-corporate p.dg-corporate-emphasis { font-weight: 700; }
 @media (min-width: 761px) {
+    .dg-sectors article:nth-child(even) .dg-corporate-image { order: 1; }
+    .dg-sectors article:nth-child(odd),
     .dg-corporate-solutions > .dg-corporate-solution:nth-child(even) {
         grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
     }

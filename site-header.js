@@ -1,3 +1,10 @@
+Object.assign(HOME_TRANSLATIONS.tr.nav, {
+    generalTrade: 'Genel Ticaret', tradeSolutions: 'Dış Ticaret Çözümleri'
+});
+Object.assign(HOME_TRANSLATIONS.en.nav, {
+    generalTrade: 'General Trade', tradeSolutions: 'International Trade Solutions'
+});
+
 document.addEventListener('DOMContentLoaded', () => {
     const header = document.querySelector('.dg-header');
     const toggle = document.querySelector('.dg-menu-toggle');
@@ -12,25 +19,57 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+    const activities = nav.querySelector('.dg-activities');
+    const areaToggle = activities.querySelector('button');
+    const areas = activities.querySelector('#dg-areas');
+    const setAreas = open => {
+        areas.hidden = !open;
+        areaToggle.setAttribute('aria-expanded', String(open));
+    };
+    activities.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'mouse') setAreas(true);
+    });
+    activities.addEventListener('pointerleave', event => {
+        if (event.pointerType === 'mouse' && !areas.contains(document.activeElement)) setAreas(false);
+    });
+    activities.addEventListener('focusout', event => {
+        if (!activities.contains(event.relatedTarget)) setAreas(false);
+    });
+    areaToggle.addEventListener('click', () => setAreas(areas.hidden));
+    activities.querySelector('.dg-activities-row a').addEventListener('click', event => {
+        if (areas.hidden && event.detail && !matchMedia('(hover: hover)').matches) {
+            event.preventDefault();
+            setAreas(true);
+        }
+    });
     const closeMenu = () => {
+        setAreas(false);
         nav.classList.remove('is-open');
         nav.inert = true;
         toggle.setAttribute('aria-expanded', 'false');
     };
     toggle.addEventListener('click', () => {
         const open = toggle.getAttribute('aria-expanded') !== 'true';
-        nav.classList.toggle('is-open', open);
+        if (!open) return closeMenu();
+        nav.classList.add('is-open');
         nav.inert = !open;
         toggle.setAttribute('aria-expanded', String(open));
     });
     document.addEventListener('click', event => { if (!header.contains(event.target)) closeMenu(); });
     document.addEventListener('keydown', event => {
         if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            if (!areas.hidden) {
+                setAreas(false);
+                areaToggle.focus();
+                return;
+            }
             closeMenu();
             toggle.focus();
         }
     });
-    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+    nav.addEventListener('click', event => {
+        if (!event.defaultPrevented && event.target.closest('a')) closeMenu();
+    });
 
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
     let displayed = 0;
@@ -74,8 +113,17 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('pageshow', update);
     motion.addEventListener('change', update);
     const currentPath = location.pathname.replace(/\/$/, '/index.html');
-    header.querySelectorAll('nav a').forEach(link => {
+    nav.querySelectorAll('a:not([href*="#"])').forEach(link => {
         const path = new URL(link.href).pathname.replace(/\/$/, '/index.html');
         if (path === currentPath) link.setAttribute('aria-current', 'page');
     });
+    const markArea = () => {
+        areas.querySelectorAll('a').forEach(link => {
+            if (link.pathname === location.pathname && link.hash === location.hash) {
+                link.setAttribute('aria-current', 'location');
+            } else link.removeAttribute('aria-current');
+        });
+    };
+    markArea();
+    window.addEventListener('hashchange', markArea);
 });

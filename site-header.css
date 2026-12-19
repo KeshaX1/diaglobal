@@ -25,10 +25,6 @@
 .dg-header a:focus-visible,.dg-header button:focus-visible { outline: 3px solid #429edb; outline-offset: 5px; }
 .dg-brand { display:block; position:relative; width:clamp(150px,14vw,200px); aspect-ratio:3491 / 456; overflow:hidden; flex-shrink:0; }
 .dg-brand img { display:block; position:absolute; width:122.2859%; max-width:none; height:auto; left:-11.7158%; top:-221.7105%; border-radius:0; }
-.dg-desktop-navigation { display:flex; align-items:center; gap:clamp(20px,2.2vw,36px); margin-inline:24px; }
-.dg-header .dg-desktop-navigation a { color:inherit; font-size:14px; font-weight:650; white-space:nowrap; text-decoration:none; border:0; }
-.dg-header .dg-desktop-navigation a:hover { color:#186eb6; }
-.dg-header .dg-desktop-navigation a::after { display:none; }
 .dg-header-actions { display:flex; align-items:center; gap:24px; }
 .dg-languages { display:flex; align-items:center; gap:5px; white-space:nowrap; }
 .dg-languages::after { content:''; height:30px; width:1px; margin-left:18px; background:rgba(255,255,255,.65); }
@@ -46,8 +42,18 @@
 .dg-navigation a:hover { color:#186eb6; }
 .dg-navigation { max-height: calc(100dvh - 110px); overflow-y: auto; }
 .dg-navigation a[aria-current="page"] { color: #186eb6; }
-@media(max-width:1100px) {
-    .dg-desktop-navigation { display:none; }
+.dg-activities-row { display:flex; align-items:stretch; border-bottom:1px solid #eee; }
+.dg-activities-row a { flex:1; border:0; }
+.dg-activities-row button { width:44px; border:0; background:transparent; color:inherit; }
+.dg-activities-row button::before { content:''; display:inline-block; width:8px; height:8px; border:solid currentColor; border-width:0 2px 2px 0; transform:rotate(45deg); }
+.dg-activities-row button[aria-expanded=true]::before { transform:rotate(225deg); }
+.dg-activities-row:hover, #dg-areas a[aria-current] { color:#186eb6; }
+#dg-areas { padding:4px 0 4px 16px; background:#f3f8fc; }
+#dg-areas a { display:block; font-size:17px; padding:12px 8px; }
+#dg-areas a:last-child { border:0; }
+@media(max-width:480px) {
+    .dg-navigation { padding:16px; }
+    .dg-navigation a { font-size:18px; }
 }
 @media(max-width:640px) {
     .dg-header { --header-inset:12px; top:var(--header-top,12px); height:64px; padding-inline:20px; }
