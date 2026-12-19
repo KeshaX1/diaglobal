@@ -1793,7 +1793,6 @@ console.log('Dia Global Website - Scripts Loaded Successfully');
 // Footer translations shared with the homepage for inner pages.
 HOME_TRANSLATIONS.tr.modern = {
     follow: 'Bizi takip edin',
-    footerCompany: 'Dia Global',
     footerSolutions: 'Çözümlerimiz',
     footerContact: 'İletişim',
     footerAddress: 'Çayiçi Mah. Yılmaz Cad. No: 33B D: 7<br>Sapanca, Sakarya · Türkiye',
@@ -1806,7 +1805,6 @@ HOME_TRANSLATIONS.tr.modern = {
 };
 HOME_TRANSLATIONS.en.modern = {
     follow: 'Follow us',
-    footerCompany: 'Dia Global',
     footerSolutions: 'Our solutions',
     footerContact: 'Contact',
     footerAddress: 'Çayiçi Mah. Yılmaz Cad. No: 33B D: 7<br>Sapanca, Sakarya · Türkiye',

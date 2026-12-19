@@ -117,7 +117,7 @@ Object.assign(HOME_TRANSLATIONS.tr.modern, {
     footerIntro: 'Tedarikten teslimata, ihtiyacınıza uygun bir yol haritası oluşturalım.',
     footerCta: 'Bizimle iletişime geçin',
     footerBrand: 'İhracat, ithalat ve tedarik süreçlerinde dünyayla aranızdaki bağlantıyı kuruyoruz.',
-    footerCompany: 'Dia Global', footerSolutions: 'Çözümlerimiz', footerContact: 'İletişim',
+    footerSolutions: 'Çözümlerimiz', footerContact: 'İletişim',
     footerAddress: 'Çayiçi Mah. Yılmaz Cad. No: 33B D: 7<br>Sapanca, Sakarya · Türkiye',
     footerNewsletter: 'Dia Global’den haber alın',
     footerCopyright: '© 2026 Dia Global. Tüm hakları saklıdır.', footerKvkk: 'KVKK Aydınlatma Metni'
@@ -128,7 +128,7 @@ Object.assign(HOME_TRANSLATIONS.en.modern, {
     footerIntro: 'From sourcing to delivery, let’s build a plan around your needs.',
     footerCta: 'Get in touch',
     footerBrand: 'Connecting your business to the world through exports, imports and sourcing.',
-    footerCompany: 'Dia Global', footerSolutions: 'Our solutions', footerContact: 'Contact',
+    footerSolutions: 'Our solutions', footerContact: 'Contact',
     footerAddress: 'Çayiçi Mah. Yılmaz Cad. No: 33B D: 7<br>Sapanca, Sakarya · Türkiye',
     footerNewsletter: 'Stay in touch with Dia Global',
     footerCopyright: '© 2026 Dia Global. All rights reserved.', footerKvkk: 'Personal Data Notice'
