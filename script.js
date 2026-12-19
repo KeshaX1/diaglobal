@@ -1,4 +1,4 @@
-const OFFICE_ADDRESS_HTML = 'Abdi İpekçi Mah. 1560. Sk. No: 11 İç Kapı No: A<br>41700 Darıca / Kocaeli';
+const OFFICE_ADDRESS_HTML = 'Abdi İpekçi Mah. 1560. Sk.<br>No: 11 İç Kapı No: A<br>41700 Darıca / Kocaeli';
 
 const HOME_TRANSLATIONS = {
     tr: {

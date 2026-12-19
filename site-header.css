@@ -40,7 +40,7 @@
 .dg-navigation.is-open { display:grid; gap:4px; }
 .dg-navigation a {
     padding:14px 8px;
-    font-size:22px;
+    font-size:24px;
     font-weight:500;
     border-bottom:1px solid #eee;
     transition:color .22s ease, padding-inline .22s ease;
@@ -62,7 +62,7 @@
 #dg-areas a { display:block; font-size:17px; font-weight:700; padding-block:12px; border:0; }
 @media(max-width:480px) {
     .dg-navigation { padding:16px; }
-    .dg-navigation a { font-size:18px; }
+    .dg-navigation a { font-size:20px; }
 }
 @media(max-width:640px) {
     .dg-header { --header-inset:12px; top:var(--header-top,12px); height:64px; padding-inline:20px; }
