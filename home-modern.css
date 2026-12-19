@@ -4,7 +4,7 @@ body.modern-home { --dg-ink:#161616; --dg-blue:#186eb6; color:#161616; font-fami
 .modern-home .dg-footer { background:#fafafa; color:#666; border-top:1px solid #ededed; padding:72px 0 20px; }
 .dg-footer-follow { display:flex; align-items:center; justify-content:flex-end; gap:10px; min-height:90px; padding:22px 28px; background:#fff; border:1px solid #ededed; border-radius:28px; box-shadow:0 10px 35px #00000004; }
 .dg-footer-social { display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; width:42px; height:42px; border-radius:12px; background:#f4f4f3; color:#222; transition:background .2s,color .2s; }
-.dg-follow-label { margin-right:auto; color:#142c46; font-size:clamp(18px,4.8vw,26px); font-weight:600; line-height:1.2; letter-spacing:-.04em; }
+.dg-follow-label { margin-right:auto; color:#000; font-size:clamp(18px,4.8vw,26px); font-weight:600; line-height:1.2; letter-spacing:-.04em; }
 .dg-footer-social:hover { background:#186eb6; color:#fff; }
 .dg-footer-grid { display:grid; grid-template-columns:1.05fr .88fr 1fr .95fr; gap:42px; padding:48px 0 44px; }
 .dg-footer-grid > * { min-width:0; }

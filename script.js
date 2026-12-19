@@ -1,4 +1,4 @@
-const OFFICE_ADDRESS_HTML = 'ABDİ İPEKÇİ MAH. 1560. SK. NO: 11 İÇ KAPI NO: A<br>DARICA / KOCAELİ';
+const OFFICE_ADDRESS_HTML = 'Abdi İpekçi Mah. 1560. Sk. No: 11 İç Kapı No: A<br>41700 Darıca / Kocaeli';
 
 const HOME_TRANSLATIONS = {
     tr: {
@@ -1411,7 +1411,7 @@ function initializeContactMap() {
     if (!mapContainer) return;
 
     // Locate the building without the internal unit number.
-    const query = encodeURIComponent('Abdi İpekçi Mahallesi, 1560. Sokak No: 11, Darıca, Kocaeli, Türkiye');
+    const query = encodeURIComponent('Abdi İpekçi Mahallesi, 1560. Sokak No: 11, 41700 Darıca, Kocaeli, Türkiye');
     mapContainer.classList.add('contact-map-fallback');
     mapContainer.innerHTML = `
         <iframe title="Dia Global – Darıca / Kocaeli"

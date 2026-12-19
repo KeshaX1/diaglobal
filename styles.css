@@ -4073,6 +4073,10 @@ body.inner-page[data-page-id="services"] .page-hero .page-description {
     gap: 10px;
 }
 
+.contact-page .contact-info h3 span {
+    color: #000;
+}
+
 .contact-page .contact-info h3 svg {
     width: 24px;
     height: 24px;

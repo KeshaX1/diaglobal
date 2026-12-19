@@ -59,7 +59,7 @@
     .dg-navigation a:is(:hover, :focus-visible) { padding-inline:16px 0; }
 }
 #dg-areas { padding:4px 0 4px 16px; }
-#dg-areas a { display:block; font-size:17px; padding-block:12px; border:0; }
+#dg-areas a { display:block; font-size:17px; font-weight:700; padding-block:12px; border:0; }
 @media(max-width:480px) {
     .dg-navigation { padding:16px; }
     .dg-navigation a { font-size:18px; }
