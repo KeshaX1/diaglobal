@@ -46,6 +46,7 @@
     transition:color .22s ease, padding-inline .22s ease;
 }
 .dg-navigation { max-height: calc(100dvh - 110px); overflow-y: auto; }
+.dg-navigation > a, .dg-activities-row > a { font-weight:600; }
 .dg-navigation a[aria-current] { color:#186eb6; }
 .dg-activities-row { display:flex; align-items:stretch; border-bottom:1px solid #eee; }
 .dg-activities-row a { flex:1; border:0; }

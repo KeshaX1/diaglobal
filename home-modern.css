@@ -12,7 +12,7 @@ body.modern-home { --dg-ink:#161616; --dg-blue:#186eb6; color:#161616; font-fami
 .dg-footer-brand a { display:block; position:relative; width:180px; max-width:100%; aspect-ratio:3491 / 456; overflow:hidden; }
 .dg-footer-brand img { display:block; position:absolute; width:122.2859%; max-width:none; height:auto; left:-11.7158%; top:-221.7105%; }
 .dg-footer-column { display:flex; flex-direction:column; align-items:flex-start; gap:9px; }
-.dg-footer-column h3 { margin:0 0 16px; color:#505050; font-size:13px; line-height:1.5; font-weight:600; letter-spacing:.12em; text-transform:uppercase; }
+.dg-footer-column h3 { margin:0 0 16px; color:#000; font-size:14px; line-height:1.5; font-weight:600; letter-spacing:.12em; text-transform:uppercase; }
 .dg-footer-column a { color:#6b6b6b; font-size:16px; line-height:1.55; }
 .dg-footer-column a:hover { color:#186eb6; text-decoration:underline; text-underline-offset:4px; }
 .dg-footer-contact address { order:-1; margin:0 0 2px; font-style:normal; font-size:16px; line-height:1.55; color:#6b6b6b; }
@@ -65,7 +65,7 @@ body.modern-home { --dg-ink:#161616; --dg-blue:#186eb6; color:#161616; font-fami
 .modern-home .dg-story-copy .dg-note { display:none; }
 .modern-home .dg-text-link { display:inline-flex; align-items:center; justify-content:center; gap:12px; border:1px solid #161616; color:#161616; border-radius:40px; padding:14px 22px; font-size:14px; font-weight:500; }
 .modern-home .dg-text-link > span:last-child { display:none; }
-.modern-home .dg-text-link:hover { background:#161616; color:white; }
+.modern-home .dg-text-link:is(:hover, :focus-visible) { background:#193d64; border-color:#193d64; color:white; }
 .modern-home .dg-approach { background:#f4f4f2; }
 .modern-home .dg-story-reverse > .dg-story-image { grid-column:1; height:420px; border-radius:80px 36px 80px 36px; }
 .modern-home .dg-story-reverse > .dg-story-copy { grid-column:2; }

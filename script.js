@@ -1,3 +1,5 @@
+const OFFICE_ADDRESS_HTML = 'ABDİ İPEKÇİ MAH. 1560. SK. NO: 11 İÇ KAPI NO: A<br>DARICA / KOCAELİ';
+
 const HOME_TRANSLATIONS = {
     tr: {
         documentTitle: 'Dia Dış Ticaret | Dia Global',
@@ -33,7 +35,7 @@ const HOME_TRANSLATIONS = {
         contact: {
             kicker: 'İletişim',
             title: 'Bize Ulaşın',
-            address: '&Ccedil;ayi&ccedil;i Mah. Y&#305;lmaz Cad. No: 33B D: 7<br>Sapanca, Sakarya<br>T&uuml;rkiye',
+            address: OFFICE_ADDRESS_HTML,
             pageLink: 'İletişim Sayfasına Git'
         },
         newsletter: {
@@ -137,7 +139,7 @@ const HOME_TRANSLATIONS = {
         contact: {
             kicker: 'Contact',
             title: 'Get in Touch',
-            address: 'Cayici Mah. Yilmaz Cad. No: 33B D: 7<br>Sapanca, Sakarya<br>Turkey',
+            address: OFFICE_ADDRESS_HTML,
             pageLink: 'Go to Contact Page'
         },
         newsletter: {
@@ -373,7 +375,7 @@ const INNER_PAGE_TRANSLATIONS = {
                 { selector: '.contact-grid .contact-info:nth-child(1) h3 span', html: 'Adres' },
                 { selector: '.contact-grid .contact-info:nth-child(2) h3 span', html: 'Telefon' },
                 { selector: '.contact-grid .contact-info:nth-child(3) h3 span', html: 'E-posta' },
-                { selector: '.contact-grid .contact-info:nth-child(1) p', html: '&Ccedil;ayi&ccedil;i Mah. Y&#305;lmaz Cad. No: 33B D: 7<br>Sapanca, Sakarya<br>T&uuml;rkiye' },
+                { selector: '.contact-grid .contact-info:nth-child(1) p', html: OFFICE_ADDRESS_HTML },
                 { selector: '.kvkk-full-block', html: '<h3 class="kvkk-full-title">&#304;LET&#304;&#350;&#304;M S&Uuml;REC&#304;NE Y&Ouml;NEL&#304;K K&#304;&#350;&#304;SEL VER&#304;LER&#304;N &#304;&#350;LENMES&#304; AYDINLATMA METN&#304;</h3><p>Bize iletmi&#351; oldu&#287;unuz bilgilerde a&#351;a&#287;&#305;da belirtilen &ouml;zel nitelikli ki&#351;isel verilerin yer almamas&#305;na &ouml;zen g&ouml;stermenizi rica ederiz:</p><ul class="kvkk-full-list"><li>Irk</li><li>Etnik k&ouml;ken</li><li>Siyasi d&uuml;&#351;&uuml;nce</li><li>Felsefi inan&ccedil;</li><li>Din, mezhep veya di&#287;er inan&ccedil;lar</li><li>K&#305;l&#305;k ve k&#305;yafet</li><li>Dernek, vak&#305;f ya da sendika &uuml;yeli&#287;i</li><li>Sa&#287;l&#305;k ve cinsel hayata ili&#351;kin veriler</li><li>Ceza mahk&ucirc;miyeti ve g&uuml;venlik tedbirleriyle ilgili veriler</li><li>Biyometrik ve genetik veriler</li></ul><div class="kvkk-full-sections"><div class="kvkk-full-section"><h4>1. Veri Sorumlusu</h4><p>6698 say&#305;l&#305; Ki&#351;isel Verilerin Korunmas&#305; Kanunu (&ldquo;KVKK&rdquo;) uyar&#305;nca, ki&#351;isel verileriniz veri sorumlusu s&#305;fat&#305;yla Dia D&#305;&#351; Ticaret taraf&#305;ndan i&#351;lenmektedir.</p></div><div class="kvkk-full-section"><h4>2. Ki&#351;isel Verilerin &#304;&#351;lenme Amac&#305;</h4><p>Ki&#351;isel verileriniz; talep, &ouml;neri, &#351;ik&acirc;yet ve ileti&#351;im s&uuml;re&ccedil;lerinizin y&uuml;r&uuml;t&uuml;lmesi, taraf&#305;n&#305;za geri d&ouml;n&uuml;&#351; sa&#287;lanmas&#305; ve hizmetlerimiz hakk&#305;nda bilgilendirme yap&#305;lmas&#305; amac&#305;yla i&#351;lenmektedir.</p></div><div class="kvkk-full-section"><h4>3. Ki&#351;isel Verilerin Aktar&#305;lmas&#305;</h4><p>Toplanan ki&#351;isel verileriniz, yasal y&uuml;k&uuml;ml&uuml;l&uuml;kler kapsam&#305;nda yetkili kamu kurum ve kurulu&#351;lar&#305;na ve gerekli olmas&#305; halinde hizmet ald&#305;&#287;&#305;m&#305;z i&#351; ortaklar&#305;na KVKK&rsquo;n&#305;n ilgili h&uuml;k&uuml;mlerine uygun olarak aktar&#305;labilecektir.</p></div><div class="kvkk-full-section"><h4>4. Ki&#351;isel Verilerin Toplanma Y&ouml;ntemi ve Hukuki Sebep</h4><p>Ki&#351;isel verileriniz, internet sitemizde yer alan ileti&#351;im formu arac&#305;l&#305;&#287;&#305;yla elektronik ortamda, KVKK&rsquo;n&#305;n 5. maddesinde belirtilen veri i&#351;leme &#351;artlar&#305;na dayal&#305; olarak toplanmaktad&#305;r.</p></div><div class="kvkk-full-section"><h4>5. KVKK Kapsam&#305;ndaki Haklar&#305;n&#305;z</h4><p>KVKK&rsquo;n&#305;n 11. maddesi uyar&#305;nca a&#351;a&#287;&#305;daki haklara sahipsiniz:</p><ul class="kvkk-full-list"><li>Ki&#351;isel verilerinizin i&#351;lenip i&#351;lenmedi&#287;ini &ouml;&#287;renme</li><li>&#304;&#351;lenmi&#351;se buna ili&#351;kin bilgi talep etme</li><li>&#304;&#351;lenme amac&#305;n&#305; &ouml;&#287;renme ve amac&#305;na uygun kullan&#305;l&#305;p kullan&#305;lmad&#305;&#287;&#305;n&#305; &ouml;&#287;renme</li><li>Aktar&#305;ld&#305;&#287;&#305; &uuml;&ccedil;&uuml;nc&uuml; ki&#351;ileri bilme</li><li>Eksik veya yanl&#305;&#351; i&#351;lenmi&#351;se d&uuml;zeltilmesini isteme</li><li>&#304;&#351;lenmesini gerektiren sebepler ortadan kalkt&#305;&#287;&#305;nda silinmesini veya yok edilmesini isteme</li><li>Bu i&#351;lemlerin &uuml;&ccedil;&uuml;nc&uuml; ki&#351;ilere bildirilmesini isteme</li><li>Aleyhinize bir sonucun ortaya &ccedil;&#305;kmas&#305;na itiraz etme</li><li>Zarara u&#287;raman&#305;z halinde tazminat talep etme</li></ul></div><div class="kvkk-full-section"><h4>6. Ba&#351;vuru ve &#304;leti&#351;im</h4><p>KVKK kapsam&#305;ndaki taleplerinizi a&#351;a&#287;&#305;daki ileti&#351;im bilgileri &uuml;zerinden taraf&#305;m&#305;za iletebilirsiniz:</p><p>E-posta: <a href="mailto:info@dia-global.com">info@dia-global.com</a></p><p>Dia Global / Dia D&#305;&#351; Ticaret</p></div></div>' },
                 { selector: '.contact-form-card .page-kicker', html: '&#304;leti&#351;im Formu' },
                 { selector: '.contact-form-card h1', html: 'Bilgilerinizi B&#305;rak&#305;n' },
@@ -480,7 +482,7 @@ const INNER_PAGE_TRANSLATIONS = {
                 { selector: '.contact-grid .contact-info:nth-child(1) h3 span', html: 'Address' },
                 { selector: '.contact-grid .contact-info:nth-child(2) h3 span', html: 'Phone' },
                 { selector: '.contact-grid .contact-info:nth-child(3) h3 span', html: 'Email' },
-                { selector: '.contact-grid .contact-info:nth-child(1) p', html: 'Cayici Mah. Yilmaz Cad. No: 33B D: 7<br>Sapanca, Sakarya<br>Turkey' },
+                { selector: '.contact-grid .contact-info:nth-child(1) p', html: OFFICE_ADDRESS_HTML },
                 { selector: '.kvkk-full-block', html: '<h3 class="kvkk-full-title">PRIVACY NOTICE FOR THE PROCESSING OF PERSONAL DATA IN THE CONTACT PROCESS</h3><p>Please ensure that the information you share with us does not include the special categories of personal data listed below:</p><ul class="kvkk-full-list"><li>Race</li><li>Ethnic origin</li><li>Political opinion</li><li>Philosophical belief</li><li>Religion, sect, or other beliefs</li><li>Dress and appearance</li><li>Association, foundation, or union membership</li><li>Health and sexual life data</li><li>Criminal convictions and security measures</li><li>Biometric and genetic data</li></ul><div class="kvkk-full-sections"><div class="kvkk-full-section"><h4>1. Data Controller</h4><p>Under the Turkish Personal Data Protection Law No. 6698, your personal data is processed by Dia Foreign Trade in its capacity as data controller.</p></div><div class="kvkk-full-section"><h4>2. Purpose of Processing</h4><p>Your personal data is processed for handling requests, suggestions, complaints, and communication workflows, responding to you, and informing you about our services.</p></div><div class="kvkk-full-section"><h4>3. Transfer of Personal Data</h4><p>Your personal data may be transferred to authorized public institutions and, where necessary, to service providers or business partners in accordance with the relevant provisions of the law.</p></div><div class="kvkk-full-section"><h4>4. Collection Method and Legal Basis</h4><p>Your personal data is collected electronically through the contact form on our website based on the data processing conditions set out in Article 5 of the law.</p></div><div class="kvkk-full-section"><h4>5. Your Rights</h4><p>Under Article 11 of the law, you have the following rights:</p><ul class="kvkk-full-list"><li>To learn whether your personal data is processed</li><li>To request information if it has been processed</li><li>To learn the purpose of processing and whether it is used accordingly</li><li>To know the third parties to whom it is transferred</li><li>To request correction if processed incompletely or inaccurately</li><li>To request deletion or destruction when the reasons requiring processing cease to exist</li><li>To request notification of these actions to third parties</li><li>To object to an unfavorable result arising from automated analysis</li><li>To request compensation in case of damage</li></ul></div><div class="kvkk-full-section"><h4>6. Application and Contact</h4><p>You can send your requests under the law to us using the contact information below:</p><p>Email: <a href="mailto:info@dia-global.com">info@dia-global.com</a></p><p>Dia Global / Dia Foreign Trade</p></div></div>' },
                 { selector: '.contact-form-card .page-kicker', html: 'Contact Form' },
                 { selector: '.contact-form-card h1', html: 'Leave Your Details' },
@@ -1404,76 +1406,20 @@ function getCurrentPageId() {
     return document.body.dataset.pageId || 'home';
 }
 
-async function initializeContactMap() {
+function initializeContactMap() {
     const mapContainer = document.getElementById('contact-map');
+    if (!mapContainer) return;
 
-    if (!mapContainer) {
-        return;
-    }
-
-    const diaGlobalLocation = [30.2603, 40.69168];
-
-    function renderFallbackMap() {
-        mapContainer.classList.add('contact-map-fallback');
-        mapContainer.innerHTML = `
-            <iframe
-                title="Dia Global konum haritası"
-                src="https://www.openstreetmap.org/export/embed.html?bbox=30.2503%2C40.68168%2C30.2703%2C40.70168&layer=mapnik&marker=40.69168%2C30.2603"
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"></iframe>
-            <a class="contact-map-fallback-link" href="https://www.openstreetmap.org/?mlat=40.69168&mlon=30.2603#map=16/40.69168/30.2603" target="_blank" rel="noopener">
-                Haritada aç
-            </a>
-        `;
-    }
-
-    if (typeof mapboxgl === 'undefined') {
-        renderFallbackMap();
-        return;
-    }
-
-    try {
-        const response = await fetch('/api/config');
-        const config = await response.json();
-        mapboxgl.accessToken = config.mapboxAccessToken || '';
-    } catch (error) {
-        console.error(error);
-        return;
-    }
-
-    if (!mapboxgl.accessToken) {
-        renderFallbackMap();
-        return;
-    }
-
-    let fallbackRendered = false;
-    const showFallbackOnce = () => {
-        if (fallbackRendered) {
-            return;
-        }
-        fallbackRendered = true;
-        renderFallbackMap();
-    };
-
-    const map = new mapboxgl.Map({
-        container: mapContainer,
-        style: 'mapbox://styles/mapbox/streets-v12',
-        center: diaGlobalLocation,
-        zoom: 16
-    });
-
-    map.on('load', () => {
-        map.resize();
-    });
-
-    map.on('error', showFallbackOnce);
-
-    map.addControl(new mapboxgl.NavigationControl(), 'top-right');
-
-    new mapboxgl.Marker({ color: '#186eb6' })
-        .setLngLat(diaGlobalLocation)
-        .setPopup(new mapboxgl.Popup({ offset: 24 }).setHTML('<strong>Dia Global</strong><br>&Ccedil;ayi&ccedil;i Mah. Y&#305;lmaz Cad. No: 33B D: 7<br>Sapanca, Sakarya'))
-        .addTo(map);
+    // Locate the building without the internal unit number.
+    const query = encodeURIComponent('Abdi İpekçi Mahallesi, 1560. Sokak No: 11, Darıca, Kocaeli, Türkiye');
+    mapContainer.classList.add('contact-map-fallback');
+    mapContainer.innerHTML = `
+        <iframe title="Dia Global – Darıca / Kocaeli"
+            src="https://www.google.com/maps?q=${query}&amp;z=17&amp;output=embed"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <a class="contact-map-fallback-link" href="https://www.google.com/maps/search/?api=1&amp;query=${query}"
+            target="_blank" rel="noopener" data-i18n="modern.openMap">Haritada aç</a>
+    `;
 }
 
 function applyInnerPageLanguage(language) {
@@ -1795,7 +1741,7 @@ HOME_TRANSLATIONS.tr.modern = {
     follow: 'Bizi takip edin',
     footerSolutions: 'Çözümlerimiz',
     footerContact: 'İletişim',
-    footerAddress: 'Çayiçi Mah. Yılmaz Cad. No: 33B D: 7<br>Sapanca, Sakarya · Türkiye',
+    footerAddress: OFFICE_ADDRESS_HTML,
     footerCopyright: '© 2026 Dia Global. Tüm hakları saklıdır.',
     footerKvkk: 'KVKK Aydınlatma Metni',
     export: 'İhracat çözümleri',
@@ -1807,7 +1753,7 @@ HOME_TRANSLATIONS.en.modern = {
     follow: 'Follow us',
     footerSolutions: 'Our solutions',
     footerContact: 'Contact',
-    footerAddress: 'Çayiçi Mah. Yılmaz Cad. No: 33B D: 7<br>Sapanca, Sakarya · Türkiye',
+    footerAddress: OFFICE_ADDRESS_HTML,
     footerCopyright: '© 2026 Dia Global. All rights reserved.',
     footerKvkk: 'Personal Data Notice',
     export: 'Export solutions',
@@ -1941,6 +1887,8 @@ HOME_TRANSLATIONS.en.corporate = {
     "text57":  "We assess road, sea and air transport options according to operational requirements, considering timing, costs and delivery conditions together.",
     "text58":  "Our aim is to complete the journey from origin to destination reliably and efficiently through careful planning and effective coordination."
 };
+HOME_TRANSLATIONS.tr.modern.openMap = 'Haritada aç';
+HOME_TRANSLATIONS.en.modern.openMap = 'Open in Maps';
 HOME_TRANSLATIONS.tr.nav.services = 'Faaliyet Alanlarımız';
 HOME_TRANSLATIONS.en.nav.services = 'What We Do';
 PAGE_TITLES.tr.services = 'Dia Global - Faaliyet Alanlarımız';
